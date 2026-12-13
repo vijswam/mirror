@@ -1,0 +1,142 @@
+---
+title: Visibility’s Citations tab
+route: /dashboard/citations
+keywords: [citations, source classes, earned media, gap sites, outreach list, outreach targets, pages to pitch, user content, forums in your markets, cited sources, cited URLs, source types, domains, top sources, export citations, third-party sources, local forums, local news sites]
+synonyms: [owned earned social sources, which sites AI cites, AI sources, links in AI answers, references in AI answers, cited pages, citations page]
+plan: all
+updated: 2026-12-12
+last_checked: 2026-12-12
+owner: Cihan
+app_version: 0.3.0
+approved: true
+sources: [docs/guides/citations.mdx]
+---
+The **Citations** tab of **Visibility** (it used to be the Citations page) lists the domains and URLs that AI engines cited in their answers to your tracked prompts, for the brand selected in the sidebar. Open it from the tabs under Visibility's header, or from **Visibility › Citations** in the sidebar. It shows which sources AI engines rely on when they answer questions in your category, and sorts them by source type. It reads the answers your tracking already collects.
+
+## Filters
+
+The date range sits at the right of Visibility's tabs: 24h (the default), 7d, 30d, 90d, All or Custom. With Custom, **From** and **To** appear in the filter row. Each filter is a button showing its choice, such as **Topic: All**:
+
+- **Topic**: one topic. It's shown only when the brand has topics.
+- **Prompt**: one tracked prompt; type to search the list.
+- **Platform**: one AI platform, or all of them.
+- **Region**: one region the answers were tracked in, or all of them.
+
+The filters are kept in the page's address, so a refresh or a shared link opens the same view. The date range, platform, region and topic come with you from Visibility's other tabs, and go with you to them. When a table is empty for the window but the brand has citations outside it, **Show all data** clears the filters and shows all dates and all sources.
+
+## The summary line
+
+Under the filters, one line on a dark card, as on Mentions, sums up the tab: the citations and the tracked results they come from, the cited domains, and the source cited most, with the share of answers that cite it. The domains and the top source follow the source choice, as **Unique Domains** does. At its end, **Ask why in Chat** opens Chat beside the page with that question and the line in its box, ready to send.
+
+## Summary cards
+
+Three cards sit at the top of the tab:
+
+- **Total Citations**: every citation in the window, across the tracked results (AI answers) in it.
+- **Unique Domains**: the cited domains in the source choice you made (**You**, **Competitors**, **Third-Party** or **All**), with their unique URLs.
+- **Avg citations per result**: the number of links per AI answer.
+
+## Source classes
+
+Under the summary cards, **Source classes** sorts every citation in the window into five classes, built on the source types:
+
+- **Yours**: your own domains (You).
+- **Earned**: Editorial, Review, Institutional and Other sites.
+- **Social**: Forum and Social sites.
+- **Competitor**: your competitors' domains.
+- **Gap**: sites on **Competitor Gaps**, which cite your competitors and never you. A gap site counts here whatever its type.
+
+A bar shows each class's share of the citations. Each class's card adds its domains and citations. Click a class to list its sites on **Domains**. The chip beside the search box clears it. **Gap** opens **Competitor Gaps**.
+
+## User content in your markets
+
+This card lists the main forums and review sites of each market your answers were tracked in, with how often AI cited them in the window. For example, Türkiye shows Ekşi Sözlük and Şikayetvar. Arabic markets have no list yet.
+
+## Top Sources and the source choice
+
+The **Top Sources** card has four tabs: **Domains**, **URLs**, **Competitor Gaps** and **Outreach list**. It opens on **URLs**.
+
+Above the Domains and URLs tables, four buttons choose which sources they list:
+
+- **You**: your brand's own domains. The **Citations** card on Overview opens the page here.
+- **Competitors**: the domains of the competitors you track.
+- **Third-Party**: every other site.
+- **All** (the default): every source.
+
+The choice doesn't change **Total Citations**, **Avg citations per result**, **Competitor Gaps** or **Outreach list**.
+
+## The Domains tab
+
+The **Domains** tab ranks each cited domain by how often it was cited, with these columns:
+
+- **Domain**: the domain, its source type, and a link that opens the site.
+- **Platforms**: the AI platforms whose answers cited it.
+- **Usage**: the share of tracked answers in the window that cite it.
+- **Avg Citations**: how many times an answer that cites the domain cites it, on average.
+
+On a domain that isn't yours or a tracked competitor's, the **+** button (**Add as competitor**) opens a dialog with a name taken from the domain. Edit the name and click **Add** to track it on the **Competitors** page.
+
+## The URLs tab
+
+The **URLs** tab ranks each cited page by its citations, with **Platforms**, **Usage** and **Citations**. Click a page's title to open its own page in Ansvisor, with every answer that cited it; the small icon beside the title opens the page itself.
+
+The tab lists up to the 2,000 most-cited URLs, and its count gives the full number. Both the Domains and URLs tables show 100 rows a page.
+
+## The Outreach list tab
+
+The **Outreach list** tab turns the gap sites into a work list. It lists the same sites as **Competitor Gaps**: third-party sites cited in at least two answers that name a competitor and not you, and never in an answer where you appear. It shows up to 200 sites, most cited first, with these columns:
+
+- **Site**: the domain, its source type and a link that opens it.
+- **Pages cited**: the site's pages those answers cite, most cited first.
+- **Prompts**: the tracked prompts those answers came from.
+- **Competitors named**: the competitors those answers name.
+- **Answers · last cited**: how many answers cite the site, and when it was last cited.
+
+It follows the page's filters, not the source choice. Ansvisor reads only what AI answers cite: it never collects contact details such as e-mail addresses.
+
+## Stores left out of the Outreach list
+
+The Outreach list leaves out stores, marketplaces and companies' own sites. They sell their own products and won't feature another brand's, so they aren't sites to reach out to. Ansvisor knows them from the site's type, or from its cited pages: product and category pages, or titles such as "Buy online". It reads nothing new to tell.
+
+**Stores and company sites left out**, above the table, counts them, and its (i) says why. To track one that competes with you, add it on the **Competitors** page.
+
+## Search domains and URLs
+
+Beside the source buttons, the search box narrows the Domains and URLs tables to the sites and pages whose address has what you type. On the URLs tab it also searches the page titles. It searches the rows listed, so on URLs the 2,000 most-cited. The Domains and URLs tabs count what matches, while the summary cards and line above keep counting every source in your choice. **Export CSV** downloads only what matches. **Clear search** shows every row again.
+
+## Export CSV
+
+**Export CSV**, the download icon at the right of Visibility's tabs while this tab is open, downloads the open table, with the filters applied:
+
+- **Domains**: each domain with its source type, citations, the answers citing it, its usage and the AI platforms.
+- **URLs**: each page with its domain, source type, title, citations, the answers citing it and its usage.
+- **Competitor Gaps**: the gap list, with each domain's source type, competitor answers, competitors and strength.
+- **Outreach list**: each site with its source type, answers, last cited date and competitors, and the addresses of its most cited pages and its prompts (up to 20 of each), with their full counts.
+
+## Source types
+
+Ansvisor gives every cited domain one of eight types:
+
+- **You**: your brand's domains and their subdomains.
+- **Competitor**: the domains of the competitors you track, and their subdomains.
+- **Editorial**: a fixed list of well-known news, tech and magazine sites.
+- **Forum**: forums and question-and-answer sites.
+- **Social**: social networks, video sites and blogging platforms.
+- **Review**: review, rating and complaint sites.
+- **Institutional**: .edu, .gov and .mil addresses (country versions included), academic addresses such as .ac.uk, Wikipedia, and a list of public and international bodies.
+- **Other**: every site that isn't on one of the lists.
+
+You and Competitor come first: a tracked competitor's domain is always Competitor, even when it's also a review site. Only competitors with a domain are matched. The other lists are short, so most sites are Other.
+
+## Sites from every market
+
+The Editorial, Forum, Social, Review and Institutional lists hold the main sites of every market Ansvisor serves, not only English ones. For example, Ekşi Sözlük, gutefrage.net, Yahoo! Chiebukuro and Naver Cafe are Forum, and Şikayetvar, Trusted Shops and Reclame Aqui are Review.
+
+A portal is read by its subdomain: cafe.naver.com is Forum, blog.naver.com is Social, news.naver.com is Editorial and naver.com itself is Other. A news site's own forum, such as gathering.tweakers.net, is Forum.
+
+## How to use the tab
+
+- **See which of your pages AI cites**: pick **You** and stay on the **URLs** tab. It lists your own pages that AI cites, on which platforms and how often. Open a page to see the prompts it's cited for.
+- **Find the third-party sources AI trusts**: choose **Third-Party**. The top of the Domains and URLs lists are the sites AI leans on most for your prompts: places to be mentioned or cited.
+- **Watch your competitors' pages**: choose **Competitors** to see which competitor domains and pages AI cites in your answers.
+- **Find outreach targets**: the **Competitor Gaps** tab lists the third-party sites AI cites when it names a competitor and not you. The **Outreach list** tab adds the pages cited and the prompts behind them, and **Export CSV** downloads it with every page's address to share with your PR or SEO team.

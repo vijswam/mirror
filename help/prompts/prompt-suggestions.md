@@ -1,0 +1,130 @@
+---
+title: Prompt Suggestions and Add All
+route: /dashboard/prompts/suggestions
+keywords: [from ai searches, prompt suggestions, data sources, suggestions ready, connect gsc and ga4, first suggestions, add all, clear all, suggested prompts, source filter, product prompts, catalog suggestions, generate by topic, edit suggestion, regenerate prompts, suggestion language, discover new areas, new topics, find new topics, new prompts, get prompt ideas, funnel stage, tofu, mofu, bofu, balanced, mixed, find new prompts]
+synonyms: [prompt ideas, recommended prompts, new prompt ideas, suggest queries, ai generate prompts, prompts for a topic, suggestions in the wrong language, prompts in turkish, empty topics from suggestions, top of funnel prompts, bottom of funnel prompts, prompts by buyer stage]
+plan: all
+updated: 2026-12-11
+last_checked: 2026-12-11
+owner: Cihan
+app_version: 0.3.0
+approved: true
+sources: [docs/guides/prompts.mdx, web/src/lib/label-tones.ts, web/src/lib/actions/discover-topics.ts, web/src/lib/funnel-stages.ts]
+---
+**Prompt Suggestions** gives you new prompts to track. Open it from the **Suggestions** tab of the **Prompts** page, after **Tracked**; the number beside it is how many suggestions are waiting. Each refresh writes a list of up to 100 prompt ideas (50 on a plan that tracks up to 50 prompts, but always 100 during the free trial), each with a topic label and a one-line reason. Your first list is written by itself a few minutes after your brand's first results come in; if it isn't there yet, your first visit to **Suggestions** writes it.
+
+## Where suggestions come from
+
+Suggestions come from four sources. The sources filter (**All sources**) shows one of them, **From your data** for both Google sources, or **Ansvisor Agents only**:
+
+- **Ansvisor Agents**: written by AI from your brand and tracking data. Each shows an estimated monthly AI volume as a grey range.
+- **Google Search Console**: queries people already search, with their impressions over the last 28 days.
+- **Google Analytics (GA4)**: pages that earn revenue or conversions, or already get AI visits, with that evidence on the row.
+- **Product catalog**: for an online shop with a product catalog, shopping questions about its categories and its top products. The **Shopping** filter lists them.
+
+When Search Console or Analytics is connected, a share of each refresh is drawn from their data.
+
+## Label colours
+
+Each source's label has its own colour: **Google Search Console** green, **Google Analytics (GA4)** orange, **DataForSEO** purple and **Business Hub** teal. Your own topic labels and **Product catalog** labels are gold. **Ansvisor Agents**, the volume and the goal labels, such as **Capture demand**, stay plain.
+
+## Your data sources
+
+A line above the list says where your suggestions come from now: your AI answers and the competitors in them, our search data and, on an online shop, your product catalog. While Search Console or GA4 isn't connected, the line asks for it, with **Connect** to **Settings › Integrations**: Ansvisor then also suggests topics and prompts from your site's searches and visits.
+
+**Details** opens each source's card, those always on first, then those you connect, each with its status or **Connect**, **Map property** or **Add feed**. Hide the line with **×**, and bring it back any time from **…** › **Connect data sources** beside **Add prompt**.
+
+## Discover new areas
+
+Above the list, admins and managers see **Discover new areas**: topics your brand doesn't track yet, those from your own data first: **From your catalog**, then **From AI searches** (searches AI engines made while answering your prompts), then **AI research**. A new brand's first ideas come by themselves once its first answers are in. Two show, and **Show N more** shows the rest. Links from the Topics tab and Today bring you here. **Find New Topics**, at the card's top right, gets up to 10 fresh ideas. Hidden with **×**, or with no idea open, the card stays as one slim line with **Find New Topics**, which brings the ideas back.
+
+## Add a topic with its prompts
+
+**Get prompt ideas** writes five prompts for a topic, all ticked. On an online store, questions asked right before buying are marked **Buying**. Untick or edit any, then **Add topic and N prompts** adds the topic and those prompts together: if the prompts can't be added, neither is the topic. Their first answers come within 24 hours. **Cancel** saves nothing.
+
+You never need a new topic to add prompts: the suggestions below go to the topics you have.
+
+## Shopping suggestions from your catalog
+
+For an online shop with a product catalog, each refresh adds two kinds of shopping suggestions, marked **Product catalog**:
+
+- the questions a shopper asks before buying in a category, using its price band;
+- buyer questions about the products that sell most, or that AI shopping answers show most.
+
+Each row names the category or the product it's about; hover **Product catalog** for more. A product one of your prompts already names isn't asked about again.
+
+## A brand without topics
+
+Suggestions are written for a brand's topics. If the brand has none, **Generate Suggestions** and **Find New Prompts** ask you to add a topic first and open **Prompts › Topics**, without using any AI.
+
+## Add, dismiss or refresh suggestions
+
+Use **Search prompts…**, at the right of the card's title, to narrow the list, **+** to add a suggestion, **×** to dismiss it and **Find New Prompts** to generate a fresh list. **Clear All** asks first, then dismisses every suggestion listed. Admins and managers can add and generate suggestions; analysts can also dismiss them. Those from Search Console or Analytics stay hidden for 30 days once dismissed.
+
+A suggestion's topic label becomes one of your topics only when you add one of its prompts. Suggestions you dismiss or clear leave no new topic behind.
+
+Suggestions stay until a new list replaces them. Click **Find New Prompts** for fresh ideas, for example after you change your content.
+
+A prompt added from suggestions gets its first results with the next daily run.
+
+## Where the controls are
+
+The search sits at the right of the card's title. The row below holds the sources filter, the language and the stage filter on the left, and the buttons on the right. In a long list, the rows scroll inside the card, so the title, search and buttons stay in view.
+
+## The language suggestions are written in
+
+Suggestions are written in your brand's content language, with their topic labels and reasons. Admins and managers can pick another beside **Find New Prompts**, or above **Generate Suggestions** when the list is empty, for example when the brand was set up in the wrong language. The language picked writes the next list on this page; new suggestions on their own keep the brand's. To change it for good, change the brand's content language in **Settings › Brands**.
+
+## New suggestions on their own
+
+When every group of prompts already has a content opportunity, Ansvisor writes a fresh list by itself after the daily run, so you have new prompts to add and new opportunities can follow. It does that at most once a week, only when no suggestion is waiting for you, and for a brand with a topic. The **Suggestions** dot in the sidebar then shows there's something new.
+
+A full new list also comes when your plan renews: on the first night of each billing period, Ansvisor puts a fresh list in place of the suggestions still waiting.
+
+A new brand doesn't wait for the night: its first list comes a few minutes after its first results, and shows under **Opportunities** on **Visibility** too.
+
+## Edit a suggestion before adding it
+
+Admins and managers can change a suggestion's words before adding it. Click the pencil beside its text, edit it, and press Enter or the tick to keep it; Esc or the cross drops the change. The row then says **Edited**, and **+** and **Add All** add it as you wrote it, under the suggestion's topic.
+
+## Generate prompts by topic
+
+**By topic** (or **Generate by topic** when the list is empty) lets admins and managers pick some of the brand's topics, each showing how many prompts it already tracks. Under the list, **Prompts per topic** picks 5, 10 or 25, and a line says how many of your prompt locations left they would use.
+
+The prompts are listed at the top of the suggestions, grouped by topic. Untick the ones you don't want and edit any text, then click **Add selected**: each is added under its topic, with the platforms and models your plan allows and the brand's location. **Regenerate** writes them again; **Dismiss** drops them. Nothing is saved until you add them.
+
+## More prompts for a large topic
+
+A topic can grow to hundreds of prompts, so you never need a new topic to add more. **By topic** reads the prompts each topic already tracks and writes new angles: comparisons and alternatives, the best options for a use or a budget, how-tos and problems, buying decisions. A prompt that repeats one you track, even with other capitals or punctuation, is left out, so a topic may get fewer than you picked.
+
+## Suggestions for a funnel stage
+
+Every new list is written for the stages of the buyer's funnel, the ones the **Funnel stage** filter on **Visibility** uses: **Learn · TOFU**, people learning about a need; **Compare · MOFU**, people comparing options; and **Choose · BOFU**, people ready to pick one.
+
+- **Find New Prompts** asks which prompts to find. **Mixed**, the recommended choice, writes an equal share of each stage. Or pick one stage, shown with an example question. The choice isn't kept.
+- **Generate Suggestions**, and the first list a brand gets, write **Mixed**.
+- In **By topic**, **Funnel stage** starts on **Mixed**. On an online shop, **Learn** has no buying questions and **Choose** has more.
+
+Each new suggestion wears its stage; **All stages**, beside the sources filter, narrows the list to one. The stage only shapes how each question is asked, not the data sources used.
+
+## Add every suggestion at once
+
+**Add All** adds every suggestion listed to **Tracked Prompts**, and the added ones leave the list. Like **Clear All**, it asks first and acts on what's listed, so a source filter or a search narrows it.
+
+The question says how many it adds and what they use: each prompt is tracked at your brand's location, so it uses one of your plan's prompt locations. For example, "Uses 5 of your 3 prompt locations left · 3 go now · 2 wait because the plan is full". On a plan with no limit, that line is left out.
+
+## When your plan's prompts are full
+
+When your plan's prompt locations run out, **Add All** and **+** still add: the suggestions past the limit become prompts **Waiting · plan full**, kept but not tracked. With none left, hovering **+** says so before you click. An amber note above the list says how many were added and how many wait.
+
+A waiting prompt never starts by itself. **Go to Tracked Prompts** opens the list, where admins and managers can **Make room**, or raise the limit: Starter upgrades, Growth adds more tracking, and Enterprise asks us.
+
+## How AI suggestions are written
+
+The suggestion engine considers five signals:
+
+1. Your brand's name, description and language.
+2. Your tracked prompts, so it doesn't repeat them.
+3. Your topics, so it reuses their labels when relevant.
+4. The competitors named most in your recent tracked AI answers.
+5. The estimated volumes of your tracked prompts, so its own estimates stay in proportion.

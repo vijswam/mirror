@@ -1,0 +1,27 @@
+{
+  "crons": [
+    {
+      "path": "/api/cron/daily-tracking",
+      "schedule": "0 2 * * *"
+    },
+    {
+      "path": "/api/cron/health-report",
+      "schedule": "0 6 * * *"
+    },
+    {
+      "path": "/api/cron/no-card-trials",
+      "schedule": "30 3 * * *"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow, noarchive, nosnippet"
+        }
+      ]
+    }
+  ]
+}

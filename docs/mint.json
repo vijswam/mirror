@@ -1,0 +1,153 @@
+{
+  "$schema": "https://mintlify.com/schema.json",
+  "name": "Mirror",
+  "logo": {
+    "light": "/logo/light.svg",
+    "dark": "/logo/dark.svg",
+    "href": "https://www.ansvisor.com"
+  },
+  "favicon": "/favicon.svg",
+  "metadata": {
+    "og:title": "Mirror Docs",
+    "og:description": "Open-source AI Marketing Platform for AI Search. Track your AI visibility in ChatGPT, Gemini, Google AI Overviews and more, then act on it.",
+    "og:image": "https://app.ansvisor.com/opengraph-image",
+    "twitter:card": "summary_large_image",
+    "twitter:image": "https://app.ansvisor.com/opengraph-image",
+    "google-site-verification": "mQlyZ6XbIBAH31OrIjuNhO7_0N-CJGobmfqcpq6biek"
+  },
+  "colors": {
+    "primary": "#6366f1",
+    "light": "#a5b4fc",
+    "dark": "#4338ca",
+    "anchors": {
+      "from": "#6366f1",
+      "to": "#8b5cf6"
+    }
+  },
+  "topbarLinks": [
+    {
+      "name": "Pricing",
+      "url": "https://www.ansvisor.com/pricing"
+    },
+    {
+      "name": "GitHub",
+      "url": "https://github.com/vijswam/mirror"
+    }
+  ],
+  "topbarCtaButton": {
+    "name": "Try the Cloud",
+    "url": "https://app.ansvisor.com/sign-up"
+  },
+  "anchors": [
+    {
+      "name": "GitHub",
+      "icon": "github",
+      "url": "https://github.com/vijswam/mirror"
+    },
+    {
+      "name": "Changelog",
+      "icon": "list",
+      "url": "https://github.com/vijswam/mirror/releases"
+    }
+  ],
+  "tabs": [
+    {
+      "name": "Guides",
+      "url": "guides"
+    },
+    {
+      "name": "Self-host",
+      "url": "self-host"
+    },
+    {
+      "name": "API Reference",
+      "url": "api-reference"
+    }
+  ],
+  "navigation": [
+    {
+      "group": "Get Started",
+      "pages": ["introduction", "quickstart"]
+    },
+    {
+      "group": "Concepts",
+      "pages": [
+        "concepts/what-is-aeo",
+        "concepts/visibility-scoring",
+        "concepts/topics-and-prompts",
+        "concepts/measuring-impact"
+      ]
+    },
+    {
+      "group": "How-to guides",
+      "pages": [
+        "guides/llm-rank-tracking",
+        "guides/track-chatgpt",
+        "guides/track-google-ai-overviews",
+        "guides/track-google-ai-mode",
+        "guides/track-gemini",
+        "guides/track-perplexity"
+      ]
+    },
+    {
+      "group": "Platform Guides",
+      "pages": [
+        "guides/add-your-first-brand",
+        "guides/demo-brand",
+        "guides/action-center",
+        "guides/chat",
+        "guides/agents",
+        "guides/answer-engine-insights",
+        "guides/topics",
+        "guides/prompts",
+        "guides/mentions",
+        "guides/citations",
+        "guides/product-visibility",
+        "guides/ai-traffic-analytics",
+        "guides/competitors",
+        "guides/content-optimization",
+        "guides/content-editor",
+        "guides/send-to-cms",
+        "guides/site-audit",
+        "guides/mirror-bot",
+        "guides/reports",
+        "guides/white-label",
+        "guides/daily-pulse",
+        "guides/menu-access",
+        "guides/mcp-server",
+        "guides/looker-studio",
+        "guides/n8n"
+      ]
+    },
+    {
+      "group": "Self-host",
+      "pages": [
+        "self-host/quickstart",
+        "self-host/docker-compose",
+        "self-host/supabase-setup",
+        "self-host/env-variables",
+        "self-host/upgrading"
+      ]
+    },
+    {
+      "group": "API Reference",
+      "pages": [
+        "api-reference/authentication",
+        "api-reference/metrics",
+        "api-reference/brands",
+        "api-reference/tracking",
+        "api-reference/webhooks",
+        "api-reference/report-card",
+        "api-reference/public-plans"
+      ]
+    },
+    {
+      "group": "Help",
+      "pages": ["faq", "security"]
+    }
+  ],
+  "footerSocials": {
+    "github": "https://github.com/vijswam/mirror",
+    "website": "https://ansvisor.com"
+  }
+}

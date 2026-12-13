@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 44" width="180" height="44" fill="none">
+  <g transform="translate(2, 2) scale(0.078)">
+    <path d="M96 96L228 164V348L96 416V96Z" fill="#1C1A17"/>
+    <path d="M416 96L284 164V348L416 416V96Z" fill="#1C1A17" fill-opacity="0.76"/>
+    <rect x="249" y="72" width="14" height="368" rx="7" fill="#1C1A17"/>
+    <path d="M256 206L298 256L256 306L214 256L256 206Z" fill="#E3B66A"/>
+  </g>
+  <text x="52" y="30" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="24" font-weight="600" letter-spacing="-0.03em" fill="#1C1A17">Mirror</text>
+</svg>

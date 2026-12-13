@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <!-- Left prism facet (solid warm ink) -->
+  <path d="M96 96L228 164V348L96 416V96Z" fill="#1C1A17"/>
+  <!-- Right prism facet (reflected warm ink) -->
+  <path d="M416 96L284 164V348L416 416V96Z" fill="#1C1A17" fill-opacity="0.72"/>
+  <!-- Central vertical mirror axis -->
+  <rect x="249" y="72" width="14" height="368" rx="7" fill="#1C1A17"/>
+  <!-- Central focal diamond -->
+  <path d="M256 212L292 256L256 300L220 256L256 212Z" fill="#D9D4CB"/>
+</svg>
